@@ -8,12 +8,27 @@ KDD process on the Kaggle dataset *Student Habits vs Academic Performance* (1,00
 
 | File | Description |
 |---|---|
-| `KDD_Project_Part1.ipynb` | Part 1: the full KDD process (selection, cleaning, transformation, classification, clustering), with the code, charts and answers |
-| `KDD_Project_Part1_Report.pdf` | The same results as a report without code: for every section, what was used and what came out |
-| `student_habits_performance.csv` | The dataset |
-| `פרויקט חלק 1.pdf` | The assignment |
+| `student_habits_performance.csv` | The dataset, used by both parts |
+
+### Part 1
+
+| File | Description |
+|---|---|
+| `Part 1/KDD_Project_Part1.ipynb` | The full KDD process (selection, cleaning, transformation, classification with a decision tree and Naive Bayes, K-means clustering), with the code, charts and answers |
+| `Part 1/KDD_Project_Part1.docx` | The same results as a report without code (Hebrew) |
+| `Part 1/KDD_Project_Part1_EN.docx` | The report in English |
+| `Part 1/פרויקט חלק 1.pdf` | The assignment |
+
+### Part 2
+
+| File | Description |
+|---|---|
+| `Part 2/KDD_Project_Part2.ipynb` | Classification with a neural network (12-7-3, back-propagation) and density-based clustering (DBSCAN) on the clean data of Part 1, with the code, charts and answers |
+| `Part 2/KDD_Project_Part2.docx` | The same results as a report without code (Hebrew): the file to submit |
+| `Part 2/פרויקט חלק 2  כולל הנחיות להצגת הפרויקט.pdf` | The assignment, with the guidelines for presenting the project |
+| `Part 2/רשימת שיבוץ מצגות.docx` | The presentation schedule |
 
 ## Running
 
-Open the notebook in Jupyter or Google Colab, put `student_habits_performance.csv` next to it (in Colab, upload it to the session files) and run all cells.
-Requires `numpy`, `pandas`, `matplotlib` and `scikit-learn`.
+Open a notebook in Jupyter or Google Colab and run all cells. `student_habits_performance.csv` must be next to the notebook or, for Part 2, in the folder above it (in Colab, upload it to the session files).
+Requires `numpy`, `pandas`, `matplotlib` and `scikit-learn`. Part 2 takes about 3 minutes.
